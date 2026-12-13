@@ -447,3 +447,11 @@ https://img.shields.io/badge/Powered%20by-DeepSeek%20AI%20Research-00a67e
 Saitama, Japan • December 2025
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. EXECUTIVE SUMMARY`
+2. `2. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+3. `3. COMPREHENSIVE WHITEPAPER`
